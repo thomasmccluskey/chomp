@@ -6,11 +6,16 @@ A simple video editor. Import your clips, arrange them on a timeline, add music 
 
 | Your computer | File |
 | --- | --- |
-| Windows 10 or later | [Chomp-0.1.0-win-x64.exe](https://github.com/thomasmccluskey/chomp/releases/latest/download/Chomp-0.1.0-win-x64.exe) |
-| Mac with an Apple chip (M1 or newer) | [Chomp-0.1.0-mac-arm64.dmg](https://github.com/thomasmccluskey/chomp/releases/latest/download/Chomp-0.1.0-mac-arm64.dmg) |
-| Mac with an Intel processor | [Chomp-0.1.0-mac-x64.dmg](https://github.com/thomasmccluskey/chomp/releases/latest/download/Chomp-0.1.0-mac-x64.dmg) |
+| Windows 10 or later | [Chomp-0.2.0-win-x64.exe](https://github.com/thomasmccluskey/chomp/releases/latest/download/Chomp-0.2.0-win-x64.exe) |
+| Mac (Apple chip or Intel) | [Chomp-0.2.0-mac-universal.dmg](https://github.com/thomasmccluskey/chomp/releases/latest/download/Chomp-0.2.0-mac-universal.dmg) |
 
-Macs need macOS Ventura (13) or later. Not sure which Mac you have? Open the Apple menu and choose **About This Mac**.
+Macs need macOS Ventura (13) or later.
+
+## Updates
+
+Chomp checks this page for a newer version when it opens. On Windows it downloads the update and asks you to restart. On a Mac it tells you and offers the download.
+
+If you have version 0.1.0, it can't update itself. Download the current version above and install it once.
 
 ## Install on a Mac
 
